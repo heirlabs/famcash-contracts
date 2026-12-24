@@ -1,6 +1,6 @@
 # Contributor License Agreement
 
-Thank you for your interest in Family.Cash contracts, a project of **HEIR Labs Pte. Ltd.** (“HEIR Labs”, “we”, “us”).
+Thank you for your interest in Family.Cash contracts, a project of **HEIR PTE. LTD.** (“HEIR Labs”, “we”, “us”).
 
 This Contributor License Agreement (“Agreement”) documents the rights granted by contributors to HEIR Labs. It is adapted from the Harmony CLA (HA-CLA-I / HA-CLA-E). You must accept this Agreement before we can merge a contribution.
 
