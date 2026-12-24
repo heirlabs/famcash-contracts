@@ -1,6 +1,6 @@
 # Contributor License Agreement
 
-Thank you for your interest in Family.Cash contracts, a project of **HEIR Labs Pte. Ltd.** (“HEIR Labs”, “we”, “us”).
+Thank you for your interest in Family.Cash contracts, a project of **HEIR PTE. LTD.** (“HEIR Labs”, “we”, “us”).
 
 This Contributor License Agreement (“Agreement”) documents the rights granted by contributors to HEIR Labs. It is adapted from the Harmony CLA (HA-CLA-I / HA-CLA-E). You must accept this Agreement before we can merge a contribution.
 
@@ -11,7 +11,7 @@ There are two forms:
 
 Sign by following [CONTRIBUTING.md](CONTRIBUTING.md).
 
-The outbound license of this repository is the MIT License in [LICENSE](LICENSE). This Agreement is inbound: it lets HEIR Labs receive, maintain, and (when we choose) publish your contribution under that license or a later OSI-approved license.
+The outbound license of this repository is the MIT + NO CLAUDE License (MITNC-1.0) in [LICENSE](LICENSE). This Agreement is inbound: it lets HEIR Labs receive, maintain, and (when we choose) publish your contribution under that license or a later license that HEIR Labs adopts for this project.
 
 ---
 
@@ -29,7 +29,7 @@ You accept and agree to the following terms for Your present and future Contribu
 
 Subject to the terms of this Agreement, You hereby grant to HEIR Labs and to recipients of software distributed by HEIR Labs a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Your Contributions and such derivative works.
 
-You also grant HEIR Labs the right to relicense Your Contributions under the MIT License or any later OSI-approved license that HEIR Labs adopts for this project.
+You also grant HEIR Labs the right to relicense Your Contributions under the MIT + NO CLAUDE License (MITNC-1.0) or any later license that HEIR Labs adopts for this project.
 
 ### 3. Grant of Patent License
 

@@ -26,7 +26,7 @@ We cannot merge a pull request until the author has signed the [CLA](CLA.md).
 
 The first commit from an unsigned author will be blocked. Signing once covers later contributions.
 
-You keep copyright in your work. You license it to HEIR Labs Pte. Ltd. and to users of this repository under MIT, and you allow HEIR Labs to publish the project under MIT or a later OSI-approved license.
+You keep copyright in your work. You license it to HEIR PTE. LTD. and to users of this repository under the MIT + NO CLAUDE License (MITNC-1.0), and you allow HEIR Labs to publish the project under MITNC-1.0 or a later license that HEIR Labs adopts for this project.
 
 ## Development
 
