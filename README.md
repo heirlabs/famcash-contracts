@@ -4,7 +4,7 @@ Isolated Solidity for [Family.Cash](https://family.cash): one estate plate, a de
 
 This tree is the audit surface. It was cut out of the HEIR web monorepo (`contracts/src/office`) so reviewers do not have to walk a product app to read the contracts. The product UI and API live elsewhere.
 
-**License:** MIT — [LICENSE](LICENSE)  
+**License:** MIT + NO CLAUDE License (MITNC-1.0), source-available: [LICENSE](LICENSE)  
 **Inbound contributions:** [CLA.md](CLA.md)  
 **Security:** [SECURITY.md](SECURITY.md)
 

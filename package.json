@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Family.Cash office smart contracts — estate plates, dead-man accounts, and family share books.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "HEIR Labs Pte. Ltd.",
   "homepage": "https://github.com/heirlabs/famcash-contracts",
   "bugs": {
